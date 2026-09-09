@@ -1,0 +1,23 @@
+# Python environments and generated files
+backend/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node/Vite dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Test and tool-generated artifacts
+playwright-report/
+test-results/
+*.log

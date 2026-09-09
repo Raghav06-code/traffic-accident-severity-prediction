@@ -1,0 +1,58 @@
+{
+  "bleeding": {
+    "title": "Severe Bleeding Control",
+    "urgency": "Critical",
+    "steps": [
+      "Ensure personal safety (wear gloves if available).",
+      "Apply direct pressure to the wound with a clean cloth or sterile dressing.",
+      "Keep pressure applied continuously for at least 5-10 minutes.",
+      "If bleeding does not stop, apply a second dressing over the first. Do not remove the initial dressing.",
+      "Elevate the injured limb above heart level if possible and safe to do so.",
+      "If bleeding is life-threatening and on a limb, apply a tourniquet if trained, placing it 2-3 inches above the wound."
+    ]
+  },
+  "fractures": {
+    "title": "Fracture and Bone Injury Care",
+    "urgency": "High",
+    "steps": [
+      "Do not try to realign the bone or push a protruding bone back in.",
+      "Control any external bleeding first by applying pressure around the wound, not directly on the bone.",
+      "Immobilize the injured area. Use a splint (folded cardboard, magazines, or wood) and secure it gently with bandages.",
+      "Apply an ice pack wrapped in a cloth to reduce swelling (do not apply ice directly to skin).",
+      "Keep the patient still and support the injured area to prevent movement."
+    ]
+  },
+  "burns": {
+    "title": "Burn Injury First Aid",
+    "urgency": "High",
+    "steps": [
+      "Cool the burn immediately under cool, running tap water for at least 10 to 20 minutes.",
+      "Do not use ice, ice water, butter, or ointments on the burn.",
+      "Remove clothing or jewelry near the burned area, but do not pull away clothing that is stuck to the skin.",
+      "Cover the burn loosely with a clean, non-stick sterile bandage or plastic wrap.",
+      "Keep the patient warm to prevent shock, as large burns can cause rapid body heat loss."
+    ]
+  },
+  "head_injury": {
+    "title": "Head, Neck, or Spine Trauma",
+    "urgency": "Critical",
+    "steps": [
+      "Assume a neck or spine injury exists and keep the person completely still. Instruct them not to move their head.",
+      "Do not move the patient unless there is an immediate danger (like fire or explosion).",
+      "If the patient is wearing a helmet, do not remove it unless it is obstructing their airway.",
+      "Control bleeding from the head by applying gentle pressure, avoiding direct pressure on a suspected skull fracture.",
+      "Monitor the patient's breathing, level of consciousness, and pupillary response closely."
+    ]
+  },
+  "shock": {
+    "title": "Shock Management",
+    "urgency": "Critical",
+    "steps": [
+      "Lay the patient down flat on their back if they are conscious and it is safe to do so.",
+      "Elevate the feet and legs slightly (about 12 inches) if there are no leg or spine fractures.",
+      "Keep the patient warm and comfortable using blankets or extra clothing.",
+      "Loosen tight clothing around the neck, chest, and waist.",
+      "Do not give the patient anything to eat or drink, as it could pose a choking hazard or complicate surgery."
+    ]
+  }
+}
